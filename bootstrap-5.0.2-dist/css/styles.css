@@ -1,0 +1,40 @@
+/* Gaya tambahan untuk header dengan gambar latar belakang */
+
+
+.header {
+    background-image: url('../../clubmotor.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Gaya tambahan untuk navbar dengan warna shadow */
+.navbar {
+    background-color: #363636;
+}
+
+.navbar .nav-link {
+    color: white;
+}
+
+/* Warna darkblue untuk tautan yang aktif (saat ini berada di halaman) */
+.navbar .nav-link:hover {
+    background-color: grey;
+}
+
+/* Gaya tambahan untuk tombol */
+.btn-primary {
+    background-color: black;
+    border-color: black;
+}
+
+/* Gaya tambahan untuk card */
+.card {
+    border: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Placeholder styling */
+.placeholder {
+    height: 20px;
+    background-color: #e0e0e0;
+}
